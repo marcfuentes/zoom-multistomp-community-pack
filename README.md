@@ -1,13 +1,22 @@
-# Zoom MultiStomp — Community Effect Pack (8 Custom Effects)
+# Zoom MultiStomp — Community Effect Pack (Wave 1 & Wave 2)
 
-[![Download Pack](https://img.shields.io/badge/Download-Community%20Pack%20v1.0.0%20(ZIP)-2563eb?style=for-the-badge&logo=github)](https://github.com/marcfuentes/zoom-multistomp-community-pack/raw/main/Zoom-MultiStomp-Community-Pack-8FX-v1.0.zip)
+[![Download Wave 2](https://img.shields.io/badge/Download-Wave%202%20v2.0.0%20(ZIP)-2563eb?style=for-the-badge&logo=github)](https://github.com/marcfuentes/zoom-multistomp-community-pack/releases/download/v2.0.0/Zoom-MultiStomp-Community-Pack-Wave2-v2.0.zip)
+[![Download Wave 1](https://img.shields.io/badge/Download-Wave%201%20v1.0.0%20(ZIP)-1e40af?style=for-the-badge&logo=github)](https://github.com/marcfuentes/zoom-multistomp-community-pack/releases/download/v1.0.0/Zoom-MultiStomp-Community-Pack-8FX-v1.0.zip)
 [![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-ff5e5b?style=for-the-badge&logo=ko-fi)](https://ko-fi.com/marcfuentes)
 [![Instagram](https://img.shields.io/badge/Instagram-@no__identifier__music-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/no_identifier_music/)
-[![Manual EN](https://img.shields.io/badge/Manual-English%20(PDF)-059669?style=for-the-badge)](https://github.com/marcfuentes/zoom-multistomp-community-pack/blob/main/manuals/Manual_EN.pdf)
-[![Manual ES](https://img.shields.io/badge/Manual-Espa%C3%B1ol%20(PDF)-d97706?style=for-the-badge)](https://github.com/marcfuentes/zoom-multistomp-community-pack/blob/main/manuals/Manual_ES.pdf)
 
-> 🎧 **Video Demos:** Watch and hear some of these effects in action on [Instagram (@no_identifier_music)](https://www.instagram.com/no_identifier_music/).  
-> ☕ **Support:** This pack is 100% free! If you enjoy these algorithms and want to support ongoing DSP development, consider [buying me a coffee on Ko-fi](https://ko-fi.com/marcfuentes).
+> 🎧 **Video Demos:** Watch and hear these effects in action on [Instagram (@no_identifier_music)](https://www.instagram.com/no_identifier_music/).  
+> ☕ **Support:** Both packs are 100% free! If you enjoy these algorithms and want to support ongoing DSP development, consider [buying me a coffee on Ko-fi](https://ko-fi.com/marcfuentes).
+
+## Wave 2 Manuals (PDF)
+- [Wave 2 Manual — English (PDF)](https://github.com/marcfuentes/zoom-multistomp-community-pack/blob/main/wave2/manuals/Manual_Wave2_EN.pdf)
+- [Wave 2 Manual — Español (PDF)](https://github.com/marcfuentes/zoom-multistomp-community-pack/blob/main/wave2/manuals/Manual_Wave2_ES.pdf)
+
+## Wave 1 Manuals (PDF)
+- [Wave 1 Manual — English (PDF)](https://github.com/marcfuentes/zoom-multistomp-community-pack/blob/main/manuals/Manual_EN.pdf)
+- [Wave 1 Manual — Español (PDF)](https://github.com/marcfuentes/zoom-multistomp-community-pack/blob/main/manuals/Manual_ES.pdf)
+
+---
 
 ### Official User Manual & Parameter Reference Guide
 **Compatible Hardware:** Zoom MS-70CDR & MS-50G (Firmware v2.10)  
@@ -20,14 +29,14 @@
 1. [Installation & Quick Start Guide](#1-installation--quick-start-guide)
 2. [Quick Reference Matrix / Knob Cheat Sheet](#2-quick-reference-matrix--knob-cheat-sheet)
 3. [Deep Dive Effect Manuals](#3-deep-dive-effect-manuals)
-   - [1. SilverSt — American Tube Clean Amplifier + 2×12 Open-Back Cab](#1-silverst--american-tube-clean-amplifier--212-open-back-cab)
-   - [2. 424mkI — Vintage Multitrack Cassette Preamp & Fuzz](#2-424mki--vintage-multitrack-cassette-preamp--fuzz)
-   - [3. Dustbox — Chainsaw Fuzz + Synthetic Sub-Octave Divider](#3-dustbox--chainsaw-fuzz--synthetic-sub-octave-divider)
-   - [4. Nimbus — Ambient Granular Cloud Synthesis](#4-nimbus--ambient-granular-cloud-synthesis)
-   - [5. Dustfall — Dirty Layered Reverb & Echo with Drive and Sag](#5-dustfall--dirty-layered-reverb--echo-with-drive-and-sag)
-   - [6. Shields — Reverse Early Reflections Multitap (Glide Guitar)](#6-shields--reverse-early-reflections-multitap-glide-guitar)
-   - [7. Ouroboros (mono) — 3-Head Tape Echo & Spring Reverb](#7-ouroboros-mono--3-head-tape-echo--spring-reverb)
-   - [8. Gatsby — Tape Saturation & Through-Zero Doubletracker](#8-gatsby--tape-saturation--through-zero-doubletracker)
+   - [1. LostFnd — Dual-Channel Ambient Multi-Effect](#1-lostfnd--dual-channel-ambient-multi-effect)
+   - [2. Tunnel — Cyclic Drone & Reactive Ambient Loop](#2-tunnel--cyclic-drone--reactive-ambient-loop)
+   - [3. SoftFoc — 90s Shoegaze Delayed Reverb & Symphonic Wash](#3-softfoc--90s-shoegaze-delayed-reverb--symphonic-wash)
+   - [4. Infinity — Variable-Clock Shoegaze Reverb & Eternal Hold](#4-infinity--variable-clock-shoegaze-reverb--eternal-hold)
+   - [5. Murmur — Continuous Microlooper & Spatial Return](#5-murmur--continuous-microlooper--spatial-return)
+   - [6. TriFuzz — Classic Stereo Triangle Fuzz](#6-trifuzz--classic-stereo-triangle-fuzz)
+   - [7. Sieve — Vintage Dual-Tap Digital Delay & VCO Modulation](#7-sieve--vintage-dual-tap-digital-delay--vco-modulation)
+   - [8. Lush — Vintage Lo-Fi Delay, Shimmer & Multivoice Haze](#8-lush--vintage-lo-fi-delay-shimmer--multivoice-haze)
 4. [Recommended Pedalboard Chain Recipes](#4-recommended-pedalboard-chain-recipes)
 
 ---
@@ -35,20 +44,20 @@
 ## 1. Installation & Quick Start Guide
 
 ### ⚠️ Golden Rule Before Flashing:
-**Always perform a complete backup of your pedal's patches and effects** prior to installing any custom `.ZDL` files. You can use standard community utilities such as *Zoom Effect Manager (ZEM)* or *Zoom Firmware Editor*. Never disconnect the USB cable during transfer.
+**Always perform a complete backup of your pedal's patches and effects** before uploading any custom `.ZDL` files. Use standard community tools such as *Zoom Effect Manager (ZEM)* or *Zoom Firmware Editor*. Never disconnect the USB cable during transfer.
 
 ### Why do all effects appear under the DELAY category?
-In the Zoom MultiStomp firmware architecture, the **Delay** category (Group ID 8) provides the largest dedicated memory arena and full support for synthesized parameter edit handlers (knobs 4 through 9). Regardless of whether an effect is a clean guitar amplifier (`SilverSt`), a high-gain fuzz (`424mkI`, `Dustbox`), or an ambient reverb (`Dustfall`), **they will always be found in the DELAY group on the pedal's display**.
+In the Zoom MultiStomp firmware architecture, the **Delay** category (Group ID 8) provides the largest dedicated memory arena and full compatibility for extended parameter edit handlers (knobs 4 through 9). Regardless of whether an effect is a fuzz (`TriFuzz`), a microlooper (`Murmur`), or an ambient reverb (`SoftFoc`, `Infinity`), **they will always be found in the DELAY group on the pedal's display**.
 
-### Included `.ZDL` binary files:
-1. `SilverSt.ZDL` &mdash; Clean American amplifier & 2×12 open-back stereo cabinet.
-2. `424mkI.ZDL` &mdash; Vintage multitrack cassette preamp and overdriven console fuzz.
-3. `Dustbox.ZDL` &mdash; Chainsaw distortion with a -2 octave square-wave sub divider.
-4. `Nimbus.ZDL` &mdash; 6-voice ambient granular cloud with scan-head navigation and Freeze.
-5. `Dustfall.ZDL` &mdash; Dual-layer dirty reverb/echo featuring parallel Drive and voltage Sag.
-6. `Shields.ZDL` &mdash; 19-tap reverse early reflections for the definitive MBV glide guitar tone.
-7. `Uroboros.ZDL` &mdash; 3-head tape echo with real motor inertia and parallel spring reverb tank.
-8. `Gatsby.ZDL` &mdash; Vintage tape saturation and through-zero flanging (−0.3 ms offset).
+### Included `.ZDL` binary files (Wave 2):
+1. `LostFnd.ZDL` (`fxid: 523 / 0x020B`) &mdash; Dual-channel multi-effect with 5 modes & flexible routing.
+2. `Tunnel.ZDL` (`fxid: 517 / 0x0205`) &mdash; Cyclic ambient drone generator with 4 motion modes and Hold.
+3. `SoftFoc.ZDL` (`fxid: 521 / 0x0209`) &mdash; Classic 90s shoegaze reverb, echo, and symphonic ensemble.
+4. `Infinity.ZDL` (`fxid: 520 / 0x0208`) &mdash; Variable-clock shoegaze reverb with flanger, saturation, and Eternal Hold.
+5. `Murmur.ZDL` (`fxid: 509 / 0x01FD`) &mdash; Continuous capture microlooper (Tape/Stretch) + Reverb/Delay return.
+6. `TriFuzz.ZDL` (`fxid: 512 / 0x0200`) &mdash; Classic stereo triangle-style fuzz with rich sustain.
+7. `Sieve.ZDL` (`fxid: 500 / 0x01F4`) &mdash; Vintage dual-tap digital delay with VCO clock modulation and Hold.
+8. `Lush.ZDL` (`fxid: 498 / 0x01F2`) &mdash; Vintage lo-fi digital delay with shimmer pitch, chorus haze, and Hold.
 
 ---
 
@@ -56,14 +65,14 @@ In the Zoom MultiStomp firmware architecture, the **Delay** category (Group ID 8
 
 | Effect | Sonic Inspiration | Chain Role | Display Knobs | Output / Notes |
 |---|---|---|---|---|
-| **SilverSt** | Fender Silverface + 2×12 | Clean Amp & Cab | `Gain`, `Width`, `Level`, `Bass`, `Middl`, `Trebl`, `Reson`, `Prese`, `Mic` | Stereo / Cab always active |
-| **424mkI** | Tascam Portastudio 424 | Cassette Preamp / Fuzz | `Trim`, `Chan`, `Mstr`, `Bass`, `Trebl`, `Level` | 5-stage analog saturation |
-| **Dustbox** | DOD FX33 Buzz Box | Sludge Fuzz + Sub-Octave | `Dust`, `Motor`, `Filter`, `Power` | Synthetic -2 oct sub |
-| **Nimbus** | Granular Cloud Synthesis | Ambient Wash / Drones | `Size`, `Pitch`, `Dens`, `Mix`, `Freeze`, `Tone`, `Speed`, `Wah` | ~3s buffer / 6 grain voices |
-| **Dustfall** | Dirty Ambient Reverb | Lo-Fi Verb / Broken Tails | `Mode`, `Decay`, `Level`, `Drive`, `Sag`, `Mix`, `Amp`, `Volume` | Base reverb + Drive/Sag |
-| **Shields** | Yamaha SPX90 (Reverse Gate) | Shoegaze Glide Guitar | `Size`, `Live`, `PreDly`, `Tone`, `Mix` | **Must place BEFORE drive!** |
-| **Ouroboros** | Roland RE-201 Space Echo | Multi-Head Tape + Spring | `Mode` (1-12), `Repeat`, `Intens`, `EchoVol`, `RevVol`, `Bass`, `Treble`, `Sat`, `Mix` | True mechanical motor inertia |
-| **Gatsby** | Strymon Deco V2 | Tape Saturation & Flange | `Sat`, `Voice`, `Tone`, `Level`, `Lag`, `Blend`, `Wobble`, `Type`, `Mix` | True Through-Zero (−0.3ms) |
+| **LostFnd** | Chase Bliss Lost + Found | Dual-Channel Multi-FX | `ModeA`, `TimeA`, `ModA`, `ModeB`, `TimeB`, `ModB`, `Route`, `Blend`, `Mix` | 5 modes x 2 channels |
+| **Tunnel** | Hologram Microcosm (Tunnel) | Cyclic Ambient Drone | `Mode`, `Time`, `Act`, `Repts`, `Shape`, `Tone`, `Hold`, `Dir`, `Mix` | 4 modes + Hold |
+| **SoftFoc** | Yamaha FX500 (Soft Focus) | 90s Shoegaze Wash | `Mix`, `Decay`, `Level`, `Echo`, `Regen`, `Tone`, `Symph`, `Rate`, `Depth` | Reverb + Echo + Ensemble |
+| **Infinity** | Pedal Partners Mesmeriser | Infinite Shoegaze Reverb | `Mode`, `Immerse`, `Blend`, `Nostalg`, `Essence`, `Saturat`, `Eternal`, `Width`, `Level` | Variable clock + Eternal |
+| **Murmur** | Tape / Granular Microlooper | Reactive Looper + Space | `Clock`, `Loop`, `LMode`, `Length`, `LMod`, `WMode`, `Time`, `WMod`, `Mix` | Listen -> Play -> Dub |
+| **TriFuzz** | Classic Triangle Muff | Stereo Sustain Fuzz | `Sustn`, `Tone`, `Level` | Simple 3-knob wall of fuzz |
+| **Sieve** | Lexicon Prime Time 93 | Dual-Tap Vintage Delay | `TimeA`, `TimeB`, `Multiply`, `Regen`, `Rolloff`, `Depth`, `Rate`, `Mix`, `Width` | Dual taps + VCO clock |
+| **Lush** | Boss PS-2 / Blush | Lo-Fi Delay + Shimmer | `Drift`, `Cascade`, `Blend`, `Shimmer`, `Pitch`, `Haze`, `Hold`, `PanDepth` | Shared clock + Hold |
 
 ---
 
@@ -71,228 +80,225 @@ In the Zoom MultiStomp firmware architecture, the **Delay** category (Group ID 8
 
 ---
 
-### 1. SilverSt — American Tube Clean Amplifier + 2×12 Open-Back Cab
+### 1. LostFnd — Dual-Channel Ambient Multi-Effect
 
 #### Sound Concept & Profile
-Inspired by classic American tube amplifiers (Fender Silverface Twin/Deluxe era) coupled with an open-back 2×12 speaker cabinet. Its voice features a firm low-end body, a natural mid scoop, and sparkling upper-mid chime. It provides two fully profiled virtual microphone perspectives: **Center** (bright, crisp, on-axis) and **Edge** (warm, rounded, off-axis).
+Inspired by the **Chase Bliss Lost + Found**, LostFnd brings two independent, simultaneous processing channels (**Channel A** and **Channel B**) inside a single MultiStomp slot—allowing parallel, series, and spilled textures that a standard single-effect slot cannot achieve. Each channel offers 5 distinct sonic engines:
+- **Reson:** Sympathetic harmonic resonator (4 stereo tuned string-like resonators).
+- **Ping:** Pinging phaser with spectral skew.
+- **Grain:** Rhythmic granular tumbler with pitch motion.
+- **Swell:** Orchestral volume swell & pitch repeater.
+- **Space:** Slow ambient reverb with lo-fi tape flutter and cassette warmth.
 
-> **Placement Tip:** Place SilverSt at the **end of your pedal chain** and connect the L/R outputs directly into your audio interface, front-of-house PA, or FRFR monitor. Its cabinet simulation is always active.
-
-#### Controls
-- **Gain (0–100):** Ranges from crystal-clear clean headroom to a smooth, compressed edge-of-breakup tone.
-- **Bass, Middl, Trebl (0–100):** Active 3-band preamp equalization.
-- **Reson (0–100):** Controls low-frequency power-stage damping and speaker resonance (thump and transient response).
-- **Prese (0–100):** Upper-mid attack and bite before entering the cabinet stage.
-- **Mic (0–100):** Virtual microphone placement (0 = Center cone, bright; 100 = Edge, warm and off-axis).
-- **Width (0–100):** Stereo microphone offset across L/R channels. Maintains perfectly safe mono fold-down without phase cancellation.
-- **Level (0–100):** Master output volume.
+#### Controls (3 Pages)
+- **ModeA / ModeB (0–100):** Selects one of the 5 modes for Channel A and Channel B (`0–19` Reson, `20–39` Ping, `40–59` Grain, `60–79` Swell, `80–100` Space).
+- **TimeA / TimeB (0–100):** Primary time, pitch, or speed control for each channel.
+- **ModA / ModB (0–100):** Secondary texture, resonance, or feedback control for each channel.
+- **Route (0–100):** Selects internal routing (`A -> B`, `A + B` parallel, `B -> A`, `Spill A`, `Spill B`) with optional end-of-chain Glue compression (`50–100`).
+- **Blend (0–100):** Balance between Channel A and Channel B.
+- **Mix (0–100):** Global dry/wet balance (0 = pure dry bypass).
 
 #### Suggested Presets
-| Preset | Gain | Width | Level | Bass | Middl | Trebl | Reson | Prese | Mic |
+| Preset | ModeA | TimeA | ModA | ModeB | TimeB | ModB | Route | Blend | Mix |
 |---|---|---|---|---|---|---|---|---|---|
-| **Pedal Platform** | 25 | 30 | 60 | 50 | 50 | 50 | 45 | 50 | 35 |
-| **Glass Clean** | 12 | 20 | 62 | 42 | 43 | 64 | 30 | 65 | 18 |
-| **Warm Edge of Breakup**| 72 | 22 | 48 | 58 | 58 | 38 | 62 | 38 | 72 |
-| **Big Studio Clean** | 35 | 40 | 56 | 62 | 38 | 54 | 68 | 55 | 32 |
+| **Lost Tape Space (Default)** | 10 (Reson) | 45 | 55 | 90 (Space) | 55 | 50 | 65 | 50 | 50 |
+| **Parallel Grain + Swell** | 50 (Grain) | 60 | 50 | 70 (Swell) | 40 | 65 | 30 | 50 | 60 |
+| **Ambient Ping Cathedral** | 30 (Ping) | 50 | 60 | 90 (Space) | 75 | 70 | 10 | 45 | 55 |
 
 ---
 
-### 2. 424mkI — Vintage Multitrack Cassette Preamp & Fuzz
+### 2. Tunnel — Cyclic Drone & Reactive Ambient Loop
 
 #### Sound Concept & Profile
-Inspired by the distinctive analog preamplifier and overdriven cassette sound of the iconic Tascam Portastudio 424 multitrack recorders. At moderate levels, it introduces warm harmonic tape coloration and musical dynamic compression. When driven aggressively, it cascades into a thick, gritty, lo-fi mixer fuzz with unmistakable 90s indie character.
+Inspired by the Tunnel mode of the **Hologram Microcosm**, Tunnel continuously listens to the last moments you played and transforms them into an evolving, cyclic ambient drone. Your dry guitar remains in full stereo while the drone blooms underneath.
 
 #### Controls
-- **Trim (0–100):** Analog input stage gain (from 1x up to ~98.9x).
-- **Chan (0–100):** Channel fader level. Pushing this knob fattens the low-mid response and increases harmonic saturation.
-- **Mstr (0–100):** Master bus level feeding the final output clipping stages.
-- **Bass & Trebl (0–100):** Console 2-band shelving EQ (50 = flat response).
-- **Level (0–100):** Output master volume post-clipping.
+- **Mode (0–100):** 4 motion behaviors: **A** (`0–24`, gentle length drift), **B** (`25–49`, half-speed read with moving low-pass), **C** (`50–74`, bandpass-filtered drone), **D** (`75–100`, reactive to pick attacks).
+- **Time (0–100):** Modulation/movement speed (0.25 to 8 seconds).
+- **Act (0–100):** Depth of the mode's motion/modulation.
+- **Repts (0–100):** Decay time / RT60 of the drone (0.25 to 20 seconds).
+- **Shape (0–100):** Contour rise/fall balance.
+- **Tone (0–100):** Low-pass filter on the wet drone return.
+- **Hold (0–100):** Values &ge; 50 freeze the current drone bank indefinitely.
+- **Dir (0–100):** Forward (`<50`) or Reverse (`>=50`) playback direction.
+- **Mix (0–100):** Linear dry/wet blend.
 
 #### Suggested Presets
-| Preset | Trim | Chan | Mstr | Bass | Trebl | Level | Sonic Character |
-|---|---|---|---|---|---|---|---|
-| **Tape Warmth (Default)** | 50 | 85 | 85 | 50 | 50 | 35 | Subtle analog compression and harmonic glue. |
-| **Maxed Console Fuzz** | 100 | 100 | 100 | 50 | 50 | 25 | Brutal lo-fi mixer fuzz with extreme saturation. |
-| **Warm Clean Preamp** | 20 | 85 | 85 | 50 | 50 | 35 | Transparent warming for cleans or acoustic instruments. |
-| **Indie Rock Crunch** | 80 | 90 | 90 | 50 | 50 | 25 | Gritty cassette edge-of-distortion drive. |
+| Preset | Mode | Time | Act | Repts | Shape | Tone | Hold | Dir | Mix |
+|---|---|---|---|---|---|---|---|---|---|
+| **Half-Speed Fog (Default)** | 37 (B) | 55 | 55 | 65 | 50 | 65 | 0 | 0 | 40 |
+| **Reverse Bandpass Pad** | 60 (C) | 40 | 65 | 80 | 50 | 55 | 0 | 75 | 50 |
+| **Attack-Reactive Swell** | 85 (D) | 30 | 70 | 70 | 60 | 75 | 0 | 0 | 45 |
 
 ---
 
-### 3. Dustbox — Chainsaw Fuzz + Synthetic Sub-Octave Divider
+### 3. SoftFoc — 90s Shoegaze Delayed Reverb & Symphonic Wash
 
 #### Sound Concept & Profile
-Inspired by the legendary and abrasive DOD FX33 Buzz Box. Combina an aggressive, buzzing chainsaw distortion with a synthetic sub-octave divider that tracks **two octaves down (-2 oct)**. The result is a delightfully chaotic, sludge-heavy wall of fuzz that turns single notes and palm mutes into devastating industrial textures.
-
-> **Control Layout (Industrial Vacuum Cleaner Theme):** Dust (octave blend), Motor (distortion gain), Filter (tone), and Power (master volume).
+Inspired by the legendary **Yamaha FX500 "Soft Focus" (Preset 40)**—the unmistakable dream-pop and shoegaze sound heard across classic 90s records. SoftFoc combines compression, sculpting EQ, twin rhythmic echoes, a dense reverb tank, and a lush post-reverb symphonic ensemble chorus.
 
 #### Controls
-- **Dust (0–100):** Balance between pure distortion (0) and the -2 octave square-wave sub (100). At 0, the octave is completely absent.
-- **Motor (0–100):** Distortion gain. As Motor increases, the octave divider becomes more chaotic and unstable.
-- **Filter (0–100):** High-shelf tone control (~3 kHz) affecting the distortion branch (0 = dark/muffled, 50 = flat, 100 = biting/sharp). Does not filter the sub-octave.
-- **Power (0–100):** Master output volume (starts low by default for speaker safety).
+- **Mix (0–100):** Global dry/wet balance (`100` for full classic rack wash, `40` for clearer dry pick attack).
+- **Decay (0–100):** Reverb tail duration.
+- **Level (0–100):** Master output level (`50` = unity gain).
+- **Echo (0–100):** Pre-delay / echo balance feeding into the reverb.
+- **Regen (0–95):** Echo repeat feedback.
+- **Tone (0–100):** Brightness of the reverb wash.
+- **Symph (0–100):** Mix amount of the post-reverb symphonic ensemble chorus (`0` = bypasses ensemble).
+- **Rate (0–100):** Modulation speed of the ensemble.
+- **Depth (0–100):** Modulation excursion depth.
 
 #### Suggested Presets
-| Preset | Dust | Motor | Filter | Power | Description |
-|---|---|---|---|---|---|
-| **Classic Buzz Box Sludge** | 50 | 60 | 50 | 25 | The signature Melvins sludge sound. |
-| **Pure Chainsaw Fuzz** | 0 | 75 | 65 | 25 | Straight-ahead chainsaw distortion with zero sub. |
-| **Sub-Bass Glitch Drone** | 90 | 40 | 30 | 30 | Dominant synthetic low-end for slow, heavy riffs. |
+| Preset | Mix | Decay | Level | Echo | Regen | Tone | Symph | Rate | Depth |
+|---|---|---|---|---|---|---|---|---|---|
+| **SF Reference (Full Wash)** | 100 | 50 | 50 | 70 | 72 | 50 | 55 | 50 | 75 |
+| **SF Play (With Dry Attack)** | 40 | 50 | 50 | 70 | 72 | 50 | 55 | 50 | 75 |
+| **Slow Cathedral Ensemble** | 65 | 80 | 50 | 55 | 60 | 45 | 70 | 35 | 80 |
 
 ---
 
-### 4. Nimbus — Ambient Granular Cloud Synthesis
+### 4. Infinity — Variable-Clock Shoegaze Reverb & Eternal Hold
 
 #### Sound Concept & Profile
-Inspired by modern ambient granular synthesis (Clouds / Mood archetype). Nimbus continuously captures your playing into a ~3-second circular audio buffer. Up to **6 independent grain voices** read staggered, randomized positions through smooth parabolic envelopes (free of clicks), feeding into resonant state-variable filters (SVF) and an all-pass stereo diffusion network.
+Inspired by the **Mesmeriser** shoegaze reverb, Infinity lets you stretch and degrade a dense ambient space by lowering its virtual clock rate—creating darker, pitch-shifted, lo-fi tails—while offering a pre-reverb flanger, warm saturation, and an **Eternal** capture layer so you can hold a frozen pad and keep playing live with reverb over top.
 
 #### Controls
-- **Size (0–100):** Grain duration (~40 ms for glitchy/textural chops to ~400 ms for smooth, floating ambient washes).
-- **Pitch (0–100):** Playback rate (0 = -1 octave, 50 = unison, 100 = +1 octave shimmer).
-- **Dens (0–100):** Active voice density (1 to 6 voices) and temporal scatter.
-- **Mix (0–100):** Dry/wet blend (audition new settings with Mix around 60–80).
-- **Freeze (0–100):** Settings ≥50 freeze the current buffer (~2.97 s) indefinitely, allowing you to sustain an infinite pad while playing clean over top.
-- **Tone (0–100):** SVF filter cutoff frequency per voice (~180 Hz to 5 kHz).
-- **Speed (0–100):** Scan-head navigation speed (75 = 1.0x normal, 50 = stationary hold, <50 = reverse playback).
-- **Wah (0–100):** Interactive character macro coupling filter resonance with a dynamic envelope follower (dynamic auto-wah reactive to pick attack).
+- **Mode (0–100):** **Shoegaze** (`0–32`, finite cloud), **Blossom** (`33–66`, diffused bloom), **Infinite** (`67–100`, massive sustained tail).
+- **Immerse (0–100):** Reverb size and decay time.
+- **Blend (0–100):** Dry/wet mix (`0` = dry stereo, `100` = full wet).
+- **Nostalg (0–100):** Pre-reverb flanger (`0` = off; above `50` adds lush resonance).
+- **Essence (0–100):** Virtual clock rate—lowering it slows down, darkens, and stretches the space.
+- **Saturat (0–100):** Warm analog-style saturation on the wet signal only.
+- **Eternal (0–100):** Moving from **Live** (`0–49`) to **Hold** (`50–100`) captures and sustains a continuous pad layer while live playing continues through the reverb.
+- **Width (0–100):** Stereo width of the wet signal (`0` = mono).
+- **Level (0–100):** Master output level (`50` = unity).
 
 #### Suggested Presets
-| Preset | Size | Pitch | Dens | Mix | Freeze | Tone | Speed | Wah |
+| Preset | Mode | Immerse | Blend | Nostalg | Essence | Saturat | Eternal | Width | Level |
+|---|---|---|---|---|---|---|---|---|---|
+| **Gaze Wall** | 0 | 60 | 100 | 15 | 75 | 45 | 0 | 75 | 50 |
+| **Soft Bloom** | 50 | 55 | 70 | 30 | 80 | 10 | 0 | 80 | 50 |
+| **Slow Bloom** | 50 | 75 | 85 | 40 | 35 | 20 | 0 | 75 | 50 |
+| **Long Sky** | 100 | 85 | 55 | 20 | 70 | 5 | 0 | 85 | 50 |
+
+---
+
+### 5. Murmur — Continuous Microlooper & Spatial Return
+
+#### Sound Concept & Profile
+Murmur is a continuous-capture microlooper paired with a stereo spatial return. Keep `Loop` in **Listen**, play a phrase, and switch to **Play** to freeze that moment—then warp it with varispeed **Tape** tricks or **Stretch** granular scrubbing, all feeding into a stereo **Reverb** or **Delay**.
+
+> **Workflow Tip:** Loop audio is temporary and not saved in presets. Always start in **Listen** (`0–32`), play a phrase, then switch to **Play** (`33–65`) or **Dub** (`66–100`).
+
+#### Controls
+- **Clock (0–100):** Master clock (`1/4x`, `1/2x`, `1x`). Lowering it slows and degrades both the loop and the spatial tail together.
+- **Loop (0–100):** **Listen** (`0–32`, captures input), **Play** (`33–65`, loops captured slice), **Dub** (`66–100`, overdubs clean input).
+- **LMode (0–100):** **Tape** (`0–49`, speed/direction) or **Stretch** (`50–100`, dual-window granular scan).
+- **Length (0–100):** Loop window length (Tape) or grain size (Stretch).
+- **LMod (0–100):** Tape speed/direction (reverse, stop, half/double speed) or Stretch scan speed/direction.
+- **WMode (0–100):** Spatial engine: **Reverb** (`0–49`) or **Delay** (`50–100`).
+- **Time (0–100):** Reverb size/decay or Delay time.
+- **WMod (0–100):** Reverb density or Delay feedback.
+- **Mix (0–100):** Spatial return amount (in Listen, also controls how much wet prints into the capture).
+
+#### Suggested Presets
+| Preset | Clock | Loop | LMode | Length | LMod | WMode | Time | WMod | Mix |
+|---|---|---|---|---|---|---|---|---|---|
+| **Half-Speed Tape Ambient** | 50 | 0 (Listen) | 0 (Tape) | 80 | 60 | 0 (Rev) | 70 | 65 | 45 |
+| **Reverse Granular Cloud** | 100 | 0 (Listen) | 75 (Strch) | 60 | 25 | 0 (Rev) | 60 | 55 | 50 |
+| **Dub Delay Microloop** | 100 | 0 (Listen) | 0 (Tape) | 50 | 75 | 75 (Dly) | 55 | 60 | 40 |
+
+---
+
+### 6. TriFuzz — Classic Stereo Triangle Fuzz
+
+#### Sound Concept & Profile
+Inspired by the iconic early-70s **Triangle Big Muff** fuzz, TriFuzz delivers singing sustain, thick low-end weight, and smooth harmonic compression—built in true stereo so it sits effortlessly in stereo chains or after stereo modulation/reverbs.
+
+#### Controls
+- **Sustn (0–100):** Gain and fuzz saturation amount.
+- **Tone (0–100):** Classic scooped-mid tilt tone stack (`0` = dark/heavy wool, `50` = balanced, `100` = bright/cutting).
+- **Level (0–100):** Output master volume.
+
+#### Suggested Presets
+| Preset | Sustn | Tone | Level | Character |
+|---|---|---|---|---|
+| **Classic 70s Lead** | 55 | 50 | 35 | Singing, balanced sustain (default). |
+| **Shoegaze Wall** | 85 | 60 | 30 | Massive saturation for stacking after Shields or SoftFoc. |
+| **Bass / Sludge Wool** | 75 | 25 | 40 | Thick, dark low-end fuzz. |
+
+---
+
+### 7. Sieve — Vintage Dual-Tap Digital Delay & VCO Modulation
+
+#### Sound Concept & Profile
+Inspired by the legendary **Lexicon Prime Time Model 93** studio delay, Sieve recreates the magic of a fixed-memory digital delay whose time and fidelity are governed by a shared variable clock—plus two independent delay taps, `Multiply` range scaling, VCO pitch modulation, and **Repeat Hold**.
+
+#### Controls
+- **TimeA / TimeB (0–100):** Independent delay offsets for Tap A and Tap B.
+- **Multiply (0–100):** Clock divider (`1x`, `2x`, `4x`, `8x`)—higher multipliers extend delay time while naturally warming and narrowing the bandwidth.
+- **Regen (0–100):** Feedback amount. Values above `90` engage **Repeat Hold**, looping the buffer indefinitely.
+- **Rolloff (0–100):** High-frequency damping inside the feedback loop.
+- **Depth (0–100):** VCO clock modulation depth (chorus, vibrato, and tape-like pitch drift).
+- **Rate (0–100):** LFO modulation rate.
+- **Mix (0–100):** Analog-style dry / wet blend.
+- **Width (0–100):** Stereo separation (`0` = mono-summed taps, `100` = Tap A hard Left / Tap B hard Right).
+
+#### Suggested Presets
+| Preset | TimeA | TimeB | Multiply | Regen | Rolloff | Depth | Rate | Mix | Width |
+|---|---|---|---|---|---|---|---|---|---|
+| **Prime Dual Chorus/Delay** | 31 | 59 | 0 (1x) | 50 | 60 | 35 | 25 | 40 | 100 |
+| **Lo-Fi 4x Ambient Echo** | 45 | 80 | 60 (4x) | 65 | 45 | 20 | 15 | 45 | 80 |
+| **Repeat Hold Texture** | 35 | 70 | 30 (2x) | 95 | 55 | 15 | 20 | 50 | 100 |
+
+---
+
+### 8. Lush — Vintage Lo-Fi Delay, Shimmer & Multivoice Haze
+
+#### Sound Concept & Profile
+Inspired by the classic 80s **Boss PS-2** and **Blush** shoegaze delay, Lush ties delay time and sample rate together on a single `Drift` knob. Short delays stay crisp and bright; long delays drop the sample rate into gritty, warm lo-fi territory—topped off with ascending/descending **Shimmer**, a 3-voice **Haze** chorus, **Hold**, and automatic stereo panning.
+
+#### Controls
+- **Drift (0–100):** Delay time & sample rate together (`70–100` = short & clean; `0–30` = long & lo-fi).
+- **Cascade (0–100):** Feedback (`92+` sustains/oscillates with warm vintage compression).
+- **Blend (0–100):** Dry/wet mix.
+- **Shimmer (0–100):** Mix of the pitch-shifted tap fed into the delay/feedback loop.
+- **Pitch (0–100):** Shimmer pitch (`0` = -1 octave, `50` = unison, `100` = +1 octave).
+- **Haze (0–100):** Blends in 3 slowly modulated chorus voices inside the delay.
+- **Hold (0–100):** Values &ge; 50 freeze the delay buffer into an endless loop while Haze and Shimmer keep moving.
+- **PanDepth (0–100):** Stereo ping-pong pan depth (`0` = mono-safe, `100` = full stereo pan).
+
+#### Suggested Presets
+| Preset | Drift | Cascade | Blend | Shimmer | Pitch | Haze | Hold | PanDepth |
 |---|---|---|---|---|---|---|---|---|
-| **Ambient Dream Cloud** | 55 | 50 | 60 | 60 | 0 | 75 | 75 | 0 |
-| **Shimmer Wash (+1 Oct)** | 70 | 100 | 75 | 50 | 0 | 65 | 75 | 15 |
-| **Sub-Atmosphere Drone** | 85 | 0 | 80 | 70 | 55 | 45 | 50 | 0 |
-| **Reverse Glitch Scatter** | 25 | 50 | 50 | 50 | 0 | 80 | 25 | 40 |
-
----
-
-### 5. Dustfall — Dirty Layered Reverb & Echo with Drive and Sag
-
-#### Sound Concept & Profile
-Dustfall is a dual-layer ambient processor crafted specifically for shoegaze walls of sound, worn tape textures, and crumbling reverb decays. It splits incoming audio into a clean base ambient layer and a parallel secondary layer that can be pushed into heavy saturation (**Drive**) and voltage starvation (**Sag**), recombining prior to an output preamp stage (**Amp**).
-
-> **The Dustfall Workflow:** `Level` shapes the base ambient wash; `Drive` and `Sag` distress the parallel copy; `Mix` controls how much destruction is blended in; `Amp` provides the final master tone color.
-
-#### Controls
-- **Mode:** Selects ambient topology: **Hall** (0–32, spacious & dark), **Spring** (33–66, metallic chime), or **BBD** (67–100, dark analog delay).
-- **Decay (0–100):** Reverb tail length or delay feedback.
-- **Level (0–100):** Base dry/reverb balance before saturation.
-- **Drive (0–100):** Gain and clipping intensity of the secondary parallel layer.
-- **Sag (0–100):** Dying-battery simulation (*voltage starvation*) that sputters and gates the decaying tails.
-- **Mix (0–100):** Balance between clean base reverb and driven/sagged layer.
-- **Amp:** Output preamp character: **Neutral** (balanced), **Murk** (dark, compressed, heavy low-mid punch), or **Open** (bright, biting edge).
-- **Volume (0–100):** Output master level.
-
-#### Suggested Presets
-| Preset | Mode | Decay | Level | Drive | Sag | Mix | Amp | Volume |
-|---|---|---|---|---|---|---|---|---|
-| **Shoegaze Fog** | Hall | 65 | 50 | 40 | 35 | 60 | Murk | 35 |
-| **Broken Spring** | Spring | 70 | 60 | 65 | 55 | 50 | Open | 30 |
-| **Degraded BBD Tape** | BBD | 50 | 50 | 30 | 20 | 45 | Neutral | 50 |
-
----
-
-### 6. Shields — Reverse Early Reflections Multitap (Glide Guitar)
-
-#### Sound Concept & Profile
-Inspired by the legendary Early Reflections ER2 "Reverse Gate" algorithm found in the classic Yamaha SPX90 rack unit. This is the definitive sonic foundation of vintage glide technique' iconic *glide guitar* technique on classic 90s shoegaze's masterpiece *classic glide albums*.
-
-Shields is not a traditional diffuse reverb: it is a meticulously calibrated pattern of **19 reverse early reflections with ascending energy gains**, designed to simulate reverse tape swell.
-
-> **⚠️ CRITICAL PEDALBOARD PLACEMENT:** Shields **MUST be placed BEFORE your fuzz, distortion, or overdriven amp**. When this rising envelope slams into an analog clipping stage, it creates the unmistakable elastic, blooming MBV wall-of-sound.
-
-#### Controls
-- **Size (0–100):** Expands or contracts the timing spacing of all 19 reflection taps (from 30 ms to 420 ms). A setting of 100 delivers the full MBV duration.
-- **Live (0–10):** Controls absorption and tail weight (5 = factory rack preset; 7 = MBV sweet spot; 10 = maximum continuous density).
-- **PreDly (0–100 ms):** Initial pre-delay prior to the reflection pattern (0 ms ensures instant pick attack coupling).
-- **Tone (0–100):** Low-pass filter for the wet signal (100 = retains vintage 12 kHz rack converter bandwidth).
-- **Mix (0–100):** Dry/wet crossfade (defaults to 100% wet for directly feeding dirt pedals).
-
-#### Suggested Presets
-| Preset | Size | Live | PreDly | Tone | Mix | Recommended Chain |
-|---|---|---|---|---|---|---|
-| **MBV classic glide albums (Default)** | 100 | 7 | 0 | 100 | 100 | `Shields` &rarr; Fuzz/Distortion &rarr; Amp |
-| **SPX90 Factory Preset 17** | 16 | 5 | 25 | 100 | 100 | `Shields` &rarr; Mild Overdrive |
-| **Subtle Glide Layer** | 70 | 6 | 10 | 60 | 50 | Ambient clean texture |
-
----
-
-### 7. Ouroboros (mono) — 3-Head Tape Echo & Spring Reverb
-
-#### Sound Concept & Profile
-Inspired by the timeless Roland RE-201 Space Echo (1974). On your pedal's screen, it appears as **`Uroboros`**.
-
-Ouroboros captures the living mechanics of an **endless analog tape loop** traveling across three fixed playback heads, driven by a variable-speed electric motor. Adjusting the `Repeat` knob changes motor speed with **authentic mechanical inertia**—resulting in genuine pitch-glide warping rather than instantaneous digital jumps. Includes analog-style recording saturation and a parallel spring reverb tank.
-
-#### Controls
-- **Mode (1–12):** Selects between the 12 historic RE-201 operating modes:
-  - *Modes 1–4:* Tape echo only (Heads 1, 2, 3, and combinations).
-  - *Modes 5–11:* Multi-head rhythmic echoes combined with the spring reverb tank.
-  - *Mode 12:* Spring reverb only.
-- **Repeat (0–100):** Tape motor speed (regulates echo time while introducing natural pitch-bending inertia).
-- **Intens (0–100):** Echo feedback (crank to push into warm, self-oscillating musical pads).
-- **EchoVol (0–100):** Tape echo volume.
-- **RevVol (0–100):** Spring reverb volume.
-- **Bass & Treble (0–100):** Passive repeat tone controls (50 = neutral).
-- **Sat (0–100):** Magnetic tape preamp drive.
-- **Mix (0–100):** Overall dry/wet master blend.
-
-#### Suggested Presets
-| Preset | Mode | Repeat | Intens | EchoVol | RevVol | Sat | Mix |
-|---|---|---|---|---|---|---|---|
-| **vintage dub Dub Chamber** | 7 (Heads 2+3 + Rev) | 45 | 70 | 65 | 40 | 40 | 50 |
-| **Rockabilly Slapback** | 1 (Head 1) | 85 | 15 | 55 | 0 | 25 | 40 |
-| **Infinite Space Oscillation** | 2 or 4 | 30 | 85 | 75 | 20 | 60 | 50 |
-
----
-
-### 8. Gatsby — Tape Saturation & Through-Zero Doubletracker
-
-#### Sound Concept & Profile
-Inspired by boutique studio tape saturation and doubletracker processors (Strymon Deco style). Gatsby unites tape machine warmth with a dual-deck player (*Reference Deck* and *Lag Deck*). Its delay offset spans down to **−0.3 ms**, unlocking authentic **Through-Zero Flanging (TZF)**: the delayed deck sweeps directly through the zero-time boundary, producing total phase cancellation and the iconic jet-sweep flange that standard flangers cannot achieve.
-
-#### Controls
-- **Sat (0–100):** Tape saturation drive (from transparent mastering glue to rich tape overdrive).
-- **Voice:** Tape formulation: **Classic** (0–49, open-reel studio deck) or **Cassette** (50–100, punchy cassette compression with extended low end).
-- **Tone (0–100):** Saturation tone control (50 = flat).
-- **Level (0–100):** Saturation output level compensation (50 = unity gain).
-- **Lag (0–100):** Time delay between decks (−0.3 ms to 500 ms).
-- **Blend (0–100):** Mix between Reference Deck and Lag Deck (50 = 50/50 balance, essential for deep TZF nulls).
-- **Wobble (0–100):** Random tape speed modulation (authentic wow & flutter).
-- **Type:** Deck phase routing: **Sum** (0–25), **Invert** (26–50), **Bounce** (51–75, stereo ping-pong), and **Auto-Sweep** (76–100).
-- **Mix (0–100):** Overall dry/wet master balance.
-
-#### Suggested Presets
-| Preset | Sat | Voice | Tone | Lag | Blend | Wobble | Type | Mix |
-|---|---|---|---|---|---|---|---|---|
-| **Through-Zero Jet Flange** | 35 | Classic | 50 | 15 | 50 | 20 | Sum | 100 |
-| **Stereo Doubler (Dimension)** | 25 | Classic | 50 | 45 | 50 | 35 | Bounce | 100 |
-| **Cassette Preamp Warmth** | 65 | Cassette | 45 | 0 | 0 | 0 | Sum | 100 |
-| **Vintage Tape Slapback** | 40 | Classic | 50 | 75 | 50 | 15 | Sum | 100 |
+| **Shoegaze Haze Delay** | 55 | 55 | 40 | 0 | 100 | 65 | 0 | 80 |
+| **Ascending Shimmer Cloud** | 40 | 75 | 45 | 50 | 100 | 40 | 0 | 100 |
+| **Lo-Fi Cassette Hold** | 20 | 60 | 50 | 20 | 0 | 50 | 60 | 50 |
 
 ---
 
 ## 4. Recommended Pedalboard Chain Recipes
 
-Take advantage of the Zoom MultiStomp's 6 simultaneous effect slots with these proven signal chains:
+Combine Wave 2 (and Wave 1!) inside your MultiStomp's 6-slot chain:
 
-### Recipe 1: The Definitive Shoegaze / Dream Pop Wall
+### Recipe 1: Ultimate 90s Shoegaze Cathedral
 ```
-[Guitar] ──► Shields (100% Wet) ──► 424mkI (Fuzz/Preamp) ──► Nimbus (Granular Cloud) ──► SilverSt (Amp + Cab) ──► [Stereo Out]
+[Guitar] ──► TriFuzz ──► SoftFoc ──► Infinity ──► [Stereo Out]
 ```
-*The rising reverse reflections from Shields smash into the 424mkI cassette preamp, Nimbus provides an ambient pad underneath, and SilverSt delivers the final studio amp and speaker response.*
+*TriFuzz lays down a thick wall of sustain, SoftFoc smears it with classic FX500 ensemble wash, and Infinity adds an Eternal hold pad underneath.*
 
-### Recipe 2: Vintage Dub & Lo-Fi Tape Ambience
+### Recipe 2: Experimental Glitch & Lost Ambient
 ```
-[Guitar / Synth] ──► Gatsby (Tape Saturation) ──► Uroboros (RE-201) ──► Dustfall (Dirty Verb) ──► [Stereo Out]
+[Guitar / Synth] ──► Murmur (Microloop) ──► LostFnd (Reson + Space) ──► Tunnel ──► [Stereo Out]
 ```
-*Gatsby adds tape warmth and stereo width, Ouroboros provides multi-head rhythmic echoes with physical pitch inertia, and Dustfall wraps the repeats in a crumbling ambient tail.*
+*Capture a quick riff in Murmur, split it through LostFnd's dual resonant/space channels, and let Tunnel turn the decay into a shifting drone.*
 
-### Recipe 3: Sludge / Glitch Chaos
+### Recipe 3: Vintage Rack & Lo-Fi Shimmer
 ```
-[Bass or Guitar] ──► Dustbox (Buzz Box Fuzz) ──► Nimbus (Freeze enabled ≥ 60) ──► SilverSt (Clean Amp) ──► [Output]
+[Guitar] ──► Sieve (Dual-Tap) ──► Lush (Shimmer + Haze) ──► [Stereo Out]
 ```
-*Brutal chainsaw riffs with a synthetic -2 octave sub frozen into shifting granular drones.*
+*Studio dual-tap rhythms feeding into Lush's lo-fi ascending shimmer and stereo panning.*
 
 ---
-*Created with love for the Zoom MultiStomp community.*
+*Created with care for **Reddit (`r/zoommultistomp`)** & **Facebook MultiStomp Groups**.*  
+*Watch demos on Instagram: [@no_identifier_music](https://www.instagram.com/no_identifier_music/) &bull; Support on [Ko-fi](https://ko-fi.com/marcfuentes)*
